@@ -24,6 +24,12 @@ export const compositorRegistry: CompositorRegistryItem[] = [
         info: require('./compositors/mutter.json'),
     },
     {
+        id: 'muffin',
+        name: 'Muffin',
+        icon: 'cinnamon',
+        info: require('./compositors/muffin.json'),
+    },
+    {
         id: 'kwin',
         name: 'KWin',
         icon: 'kde',
@@ -50,6 +56,7 @@ export const compositorRegistry: CompositorRegistryItem[] = [
     {
         id: 'niri',
         name: 'niri',
+        icon: 'niri',
         info: require('./compositors/niri.json'),
     },
     {
